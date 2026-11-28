@@ -1,0 +1,20 @@
+# Obsidian：设备相关的工作区状态与缓存不入库
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+
+# Obsidian：回收站与同步冲突副本
+.trash/
+**/*.conflict-*
+
+# 操作系统生成的隐藏文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地工具数据与临时文件
+.workbuddy/
+*.tmp
+*.swp
+~$*
